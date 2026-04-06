@@ -9,7 +9,7 @@ const BookDetails = () => {
   const book = expectedData.find(bId => id == bId.bookId)
   const { author, image, bookName, rating, category, tags, review, totalPages, yearOfPublishing, publisher } = book;
  
-  const {handelReadList, handelWishList, readList, setReadList} = useContext(BooksContext)
+  const {handelReadList, handelWishList} = useContext(BooksContext)
   return (
 
     <div className='flex flex-col md:flex-row p-5 justify-between gap-10 container mx-auto my-10 '>

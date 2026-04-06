@@ -1,4 +1,5 @@
 import React, { createContext, useState } from 'react';
+import { toast } from 'react-toastify';
 
 export const BooksContext = createContext()
 
@@ -13,10 +14,11 @@ const BookContext = ({ children }) => {
     console.log(currentBook)
     const isExist = readList.find((book) => book.bookId === currentBook.bookId)
     if (isExist) {
-      alert("Book already exist")
+      toast.error("Book Already Exist In Read List")
       return;
     } else {
       setReadList([...readList, currentBook])
+      toast.success("Book Added To Read List")
 
     }
   }
@@ -26,16 +28,18 @@ const BookContext = ({ children }) => {
     const isExistReadList = readList.find(book => book.bookId === currentBook.bookId)
 
     if(isExistReadList){
-      alert("books already exist ")
+      toast.error("Books Already Exist In Read List ")
       return;
     }
 
     const isExist = wishList.find((book) => book.bookId === currentBook.bookId)
     if (isExist) {
-      alert("Book already exist")
+      toast.error("Book Already Exist In Wish List")
       return;
     } else {
       setWishList([...wishList, currentBook])
+      toast.success("Book Added To Wish List")
+
 
     }
   }
