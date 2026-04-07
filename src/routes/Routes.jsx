@@ -4,6 +4,7 @@ import Hero from '../Components/Hero'
 import Books from '../Components/Books'
 import ErrorMessage from '../Components/ErrorMessage'
 import BookDetails from '../Components/BookDetails'
+import Recharts from '../Components/Recharts'
 
 
 export const router = createBrowserRouter ([
@@ -18,6 +19,10 @@ export const router = createBrowserRouter ([
       {
         path: "/books",
         element: <Books />
+      },
+      {
+        path: "/pageToRead",
+        element: <Recharts />
       },
       {
         path: "/bookDetails/:id",

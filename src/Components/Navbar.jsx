@@ -15,7 +15,7 @@ const Navbar = () => {
 
       <li><NavLink
         className={({ isActive }) => `mr-2 font-semibold ${isActive ? " text-green-500 border border-green-500" : ""}`}
-        to={"/page-to-read"}>Page to Read</NavLink></li>
+        to={"/pageToRead"}>Page to Read</NavLink></li>
 
     </>
   )

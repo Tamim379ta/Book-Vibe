@@ -18,7 +18,7 @@ const bookPromise = fetch('/data.json').then(res => res.json())
               src={Img}
             />
             <div>
-              <h1 className="text-5xl font-bold">Books to freshen up <br /> your bookshelf</h1>
+              <h1 className="text-2xl md:text-5xl font-bold">Books to freshen up <br /> your bookshelf</h1>
               <button className="btn btn-success mt-4">View The List</button>
             </div>
           </div>

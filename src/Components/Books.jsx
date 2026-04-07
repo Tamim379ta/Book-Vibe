@@ -4,7 +4,7 @@ import 'react-tabs/style/react-tabs.css';
 import ReadList from './ReadList';
 import WishList from './WishList';
 
-const Books = ({readList, wishList}) => {
+const Books = () => {
   return (
     <div className='container mx-auto my-10' >
 
@@ -15,11 +15,11 @@ const Books = ({readList, wishList}) => {
         </TabList>
 
         <TabPanel>
-          <ReadList readList={readList} />
+          <ReadList  />
         </TabPanel>
 
         <TabPanel>
-         <WishList wishList={wishList} />  
+         <WishList  />  
         </TabPanel>
       </Tabs>
 
